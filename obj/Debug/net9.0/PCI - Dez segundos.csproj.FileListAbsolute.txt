@@ -1,0 +1,14 @@
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\bin\Debug\net9.0\PCI - Dez segundos.exe
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\bin\Debug\net9.0\PCI - Dez segundos.deps.json
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\bin\Debug\net9.0\PCI - Dez segundos.runtimeconfig.json
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\bin\Debug\net9.0\PCI - Dez segundos.dll
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\bin\Debug\net9.0\PCI - Dez segundos.pdb
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\PCI - Dez segundos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\PCI - Dez segundos.AssemblyInfoInputs.cache
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\PCI - Dez segundos.AssemblyInfo.cs
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\PCI - Dez segundos.csproj.CoreCompileInputs.cache
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\PCI - Dez segundos.dll
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\refint\PCI - Dez segundos.dll
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\PCI - Dez segundos.pdb
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\PCI - Dez segundos.genruntimeconfig.cache
+C:\Users\loren\OneDrive\Documents\PCI - Dez segundos\obj\Debug\net9.0\ref\PCI - Dez segundos.dll
